@@ -1,0 +1,8 @@
+CONVERT FORMAT VBOX .VDI
+
+  VBoxManage.exe convertfromraw -format VDI [alamat file].img [alamat file].vdi
+
+
+https://nazmiakurniawatisite.wordpress.com/2017/10/20/first-blog-post/
+
+
