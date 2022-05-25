@@ -1,3 +1,8 @@
+Masuk direktori VBOX
+
+  cd “Program Files\OracleVirtualBox”
+
+
 CONVERT FORMAT VBOX .VDI
 
   VBoxManage.exe convertfromraw -format VDI [alamat file].img [alamat file].vdi
