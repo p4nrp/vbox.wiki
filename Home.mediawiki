@@ -11,3 +11,8 @@ CONVERT FORMAT VBOX .VDI
 https://nazmiakurniawatisite.wordpress.com/2017/10/20/first-blog-post/
 
 
+ENABLE NESTED VT-X/AMD-V
+
+  VBoxManage modifyvm <YourVirtualMachineName> --nested-hw-virt on
+
+
